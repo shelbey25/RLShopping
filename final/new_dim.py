@@ -205,7 +205,10 @@ class TrainingCallback(BaseCallback):
         return True
 
 callback = TrainingCallback(check_freq=1000)
-model = PPO("MlpPolicy", env, verbose=0, learning_rate=1.5e-4)
+model = PPO("MlpPolicy", env, verbose=0, learning_rate=2e-4, n_steps=2048,
+    batch_size=64,
+    ent_coef=0.01,
+    clip_range=0.2)
 model.learn(total_timesteps=100_000, callback=callback)
 
 
