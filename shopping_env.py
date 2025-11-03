@@ -91,7 +91,7 @@ class ShoppingEnv(gym.Env):
 
     def _distance(self, s1, s2):
         (x1, y1), (x2, y2) = self.store_coords[s1], self.store_coords[s2]
-        return np.sqrt((x1 - x2)**2 + (y1 - y2)**2)
+        return np.sqrt((x1 - x2)**2 + (y1 - y2)**2)*1.35  #miles with some detours
 
     def step(self, action):
         done = False

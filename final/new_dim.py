@@ -91,7 +91,7 @@ class ShoppingEnv(gym.Env):
 
     def _distance(self, s1, s2):
         (x1, y1), (x2, y2) = self.store_coords[s1], self.store_coords[s2]
-        return np.sqrt((x1 - x2)**2 + (y1 - y2)**2)
+        return np.sqrt((x1 - x2)**2 + (y1 - y2)**2)*1.35  #miles with some detours
 
     def step(self, action):
         done = False
@@ -117,7 +117,7 @@ class ShoppingEnv(gym.Env):
         for i, item in enumerate(self.shopping_list):
             if buy_vector[i] == 1:
                 if item in self.remaining_items:
-                    if item in self.item_prices and store_action in self.item_prices[item]:
+                    if item in self.item_prices and store_action in self.item_prices[item] and self.item_prices[item][store_action] != -1:
                         item_cost += self.item_prices[item][store_action]*self.quantity_count[item]
                         bought_items.append(item)
                         reward += self.store_sway/2
@@ -163,6 +163,7 @@ class ShoppingEnv(gym.Env):
 
 from stable_baselines3 import PPO
 
+
 # Define stores and prices
 store_coords = {
     0: (0, 0),  # home
@@ -173,13 +174,13 @@ store_coords = {
 
 item_prices = {
     "milk": {1: 3.5, 2: 300.0, 3: 15.2},
-    "bread": {1: 200.0, 2: 2.2, 3: 100.8},
-    "eggs": {1: 200.5, 2: 200.0, 3: 2.2},
+    "bread": {1: 200.0, 2: 2.2, 3: -1},
+    "eggs": {1: 200.5, 2: 200.0, 3: 2.5},
 }
 
 shopping_list = ["milk", "bread", "eggs"]
 
-quantity_count = {"milk": 20, "bread": 0, "eggs": 1}
+quantity_count = {"milk": 20, "bread": 1, "eggs": 1}
 
 env = ShoppingEnv(store_coords, item_prices, shopping_list, quantity_count)
 

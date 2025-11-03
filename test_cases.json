@@ -1,1802 +1,1242 @@
 [
-  {
-    "store_coords": {
-      "0": [
-        8.8,
-        3.7
-      ],
-      "1": [
-        1.3,
-        4.7
-      ],
-      "2": [
-        9.5,
-        8.1
-      ],
-      "3": [
-        2.8,
-        2.3
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "dish soap (19 oz)": {
+                "1": 1.09,
+                "2": 1.18,
+                "3": 1.69,
+                "4": 1.49,
+                "5": 1.39
+            },
+            "orange juice (59 oz)": {
+                "1": 2.49,
+                "2": 2.88,
+                "3": 3.49,
+                "4": 3.59,
+                "5": 3.19
+            },
+            "onn. usb-c cable 10ft": {
+                "1": -1,
+                "2": 8.88,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "frozen pepperoni pizza (12\")": {
+                "1": 3.49,
+                "2": 3.98,
+                "3": -1,
+                "4": -1,
+                "5": 4.19
+            },
+            "white sandwich bread (20oz)": {
+                "1": 1.29,
+                "2": 1.48,
+                "3": 2.49,
+                "4": 2.19,
+                "5": 1.99
+            },
+            "room essentials microfiber sheet set (twin)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": 14.99,
+                "5": -1
+            },
+            "baby carrots (1 lb)": {
+                "1": 0.95,
+                "2": 1.14,
+                "3": 1.49,
+                "4": 1.59,
+                "5": 1.29
+            },
+            "black beans (15 oz can)": {
+                "1": 0.89,
+                "2": 0.94,
+                "3": 1.09,
+                "4": 1.19,
+                "5": 0.99
+            },
+            "publix premium key lime pie (whole)": {
+                "1": -1,
+                "2": -1,
+                "3": 9.99,
+                "4": -1,
+                "5": -1
+            },
+            "piggly wiggly sweet tea (1 gal)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 2.49
+            }
+        },
+        "shopping_list": [
+            "dish soap (19 oz)",
+            "orange juice (59 oz)",
+            "onn. usb-c cable 10ft",
+            "frozen pepperoni pizza (12\")",
+            "white sandwich bread (20oz)",
+            "room essentials microfiber sheet set (twin)",
+            "baby carrots (1 lb)",
+            "black beans (15 oz can)",
+            "publix premium key lime pie (whole)",
+            "piggly wiggly sweet tea (1 gal)"
+        ],
+        "quantity_count": {
+            "dish soap (19 oz)": 1,
+            "orange juice (59 oz)": 2,
+            "onn. usb-c cable 10ft": 1,
+            "frozen pepperoni pizza (12\")": 1,
+            "white sandwich bread (20oz)": 1,
+            "room essentials microfiber sheet set (twin)": 4,
+            "baby carrots (1 lb)": 2,
+            "black beans (15 oz can)": 2,
+            "publix premium key lime pie (whole)": 1,
+            "piggly wiggly sweet tea (1 gal)": 0
+        }
     },
-    "shopping_list": [
-      "yogurt",
-      "cheese",
-      "juice",
-      "apple"
-    ],
-    "item_prices": {
-      "yogurt": {
-        "1": 3.56,
-        "2": 2.77,
-        "3": 3.73,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cheese": {
-        "1": 3.44,
-        "2": 4.8,
-        "3": 3.8,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "juice": {
-        "1": 2.2,
-        "2": 2.04,
-        "3": 1.61,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "apple": {
-        "1": 4.87,
-        "2": 10.27,
-        "3": 8.78,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "toilet paper (12 mega rolls)": {
+                "1": 5.99,
+                "2": 6.48,
+                "3": 8.49,
+                "4": 9.49,
+                "5": 7.49
+            },
+            "specially selected brioche buns (8 ct)": {
+                "1": 3.49,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "sriracha sauce (17 oz)": {
+                "1": -1,
+                "2": 4.29,
+                "3": -1,
+                "4": 4.99,
+                "5": 4.69
+            },
+            "kirkwood red bag chicken fillets (24 oz)": {
+                "1": 7.49,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "piggly wiggly hot chicken salad (deli 1 lb)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 6.99
+            },
+            "romaine hearts (3 ct)": {
+                "1": 2.49,
+                "2": 2.78,
+                "3": 3.29,
+                "4": 3.39,
+                "5": 2.99
+            },
+            "coca-cola 12-pack (12oz cans)": {
+                "1": 6.99,
+                "2": 7.49,
+                "3": 8.49,
+                "4": 8.99,
+                "5": 8.29
+            },
+            "peanut butter (16 oz)": {
+                "1": 1.49,
+                "2": 1.74,
+                "3": 2.29,
+                "4": 2.39,
+                "5": 1.99
+            },
+            "energy drink 4-pack": {
+                "1": -1,
+                "2": 4.48,
+                "3": -1,
+                "4": 5.29,
+                "5": 4.19
+            },
+            "ground beef 80/20 (1 lb)": {
+                "1": 3.69,
+                "2": 3.79,
+                "3": 4.29,
+                "4": 4.39,
+                "5": 4.09
+            }
+        },
+        "shopping_list": [
+            "toilet paper (12 mega rolls)",
+            "specially selected brioche buns (8 ct)",
+            "sriracha sauce (17 oz)",
+            "kirkwood red bag chicken fillets (24 oz)",
+            "piggly wiggly hot chicken salad (deli 1 lb)",
+            "romaine hearts (3 ct)",
+            "coca-cola 12-pack (12oz cans)",
+            "peanut butter (16 oz)",
+            "energy drink 4-pack",
+            "ground beef 80/20 (1 lb)"
+        ],
+        "quantity_count": {
+            "toilet paper (12 mega rolls)": 1,
+            "specially selected brioche buns (8 ct)": 5,
+            "sriracha sauce (17 oz)": 2,
+            "kirkwood red bag chicken fillets (24 oz)": 2,
+            "piggly wiggly hot chicken salad (deli 1 lb)": 1,
+            "romaine hearts (3 ct)": 5,
+            "coca-cola 12-pack (12oz cans)": 0,
+            "peanut butter (16 oz)": 0,
+            "energy drink 4-pack": 0,
+            "ground beef 80/20 (1 lb)": 0
+        }
     },
-    "quantity_count": {
-      "yogurt": 1,
-      "cheese": 3,
-      "juice": 3,
-      "apple": 3,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "granulated sugar (4 lb)": {
+                "1": 2.39,
+                "2": 2.64,
+                "3": 3.19,
+                "4": 3.29,
+                "5": 2.89
+            },
+            "broccoli crowns (1 lb)": {
+                "1": 1.79,
+                "2": 1.98,
+                "3": 2.19,
+                "4": 2.29,
+                "5": 2.09
+            },
+            "baby carrots (1 lb)": {
+                "1": 0.95,
+                "2": 1.14,
+                "3": 1.49,
+                "4": 1.59,
+                "5": 1.29
+            },
+            "white sandwich bread (20oz)": {
+                "1": 1.29,
+                "2": 1.48,
+                "3": 2.49,
+                "4": 2.19,
+                "5": 1.99
+            },
+            "almond milk unsweetened (64 oz)": {
+                "1": 2.19,
+                "2": 2.38,
+                "3": -1,
+                "4": 2.59,
+                "5": -1
+            },
+            "great value mesquite bbq chips (party size)": {
+                "1": -1,
+                "2": 3.68,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "toilet paper (12 mega rolls)": {
+                "1": 5.99,
+                "2": 6.48,
+                "3": 8.49,
+                "4": 9.49,
+                "5": 7.49
+            },
+            "aa batteries (24 ct)": {
+                "1": 7.99,
+                "2": 9.88,
+                "3": 11.99,
+                "4": -1,
+                "5": 10.49
+            },
+            "romaine hearts (3 ct)": {
+                "1": 2.49,
+                "2": 2.78,
+                "3": 3.29,
+                "4": 3.39,
+                "5": 2.99
+            },
+            "corn flakes cereal (18 oz)": {
+                "1": 1.79,
+                "2": 2.18,
+                "3": 2.99,
+                "4": 2.89,
+                "5": 2.49
+            }
+        },
+        "shopping_list": [
+            "granulated sugar (4 lb)",
+            "broccoli crowns (1 lb)",
+            "baby carrots (1 lb)",
+            "white sandwich bread (20oz)",
+            "almond milk unsweetened (64 oz)",
+            "great value mesquite bbq chips (party size)",
+            "toilet paper (12 mega rolls)",
+            "aa batteries (24 ct)",
+            "romaine hearts (3 ct)",
+            "corn flakes cereal (18 oz)"
+        ],
+        "quantity_count": {
+            "granulated sugar (4 lb)": 2,
+            "broccoli crowns (1 lb)": 2,
+            "baby carrots (1 lb)": 3,
+            "white sandwich bread (20oz)": 2,
+            "almond milk unsweetened (64 oz)": 3,
+            "great value mesquite bbq chips (party size)": 1,
+            "toilet paper (12 mega rolls)": 1,
+            "aa batteries (24 ct)": 0,
+            "romaine hearts (3 ct)": 0,
+            "corn flakes cereal (18 oz)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "ice cream (48 oz)": {
+                "1": -1,
+                "2": 3.24,
+                "3": 5.49,
+                "4": 5.29,
+                "5": 4.99
+            },
+            "broccoli crowns (1 lb)": {
+                "1": 1.79,
+                "2": 1.98,
+                "3": 2.19,
+                "4": 2.29,
+                "5": 2.09
+            },
+            "frozen pepperoni pizza (12\")": {
+                "1": 3.49,
+                "2": 3.98,
+                "3": -1,
+                "4": -1,
+                "5": 4.19
+            },
+            "friendly farms protein yogurt (vanilla 32 oz)": {
+                "1": 3.69,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "equate daily multivitamin (200 ct)": {
+                "1": -1,
+                "2": 7.44,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "good & gather blue corn tortilla chips (16 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": 3.29,
+                "5": -1
+            },
+            "old-fashioned oats (42 oz)": {
+                "1": 2.79,
+                "2": 3.28,
+                "3": 3.79,
+                "4": 3.99,
+                "5": 3.39
+            },
+            "sriracha sauce (17 oz)": {
+                "1": -1,
+                "2": 4.29,
+                "3": -1,
+                "4": 4.99,
+                "5": 4.69
+            },
+            "paper towels (6 rolls)": {
+                "1": 5.49,
+                "2": 6.24,
+                "3": 7.79,
+                "4": 8.19,
+                "5": 6.99
+            },
+            "trail mix (24 oz)": {
+                "1": 4.99,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 5.49
+            }
+        },
+        "shopping_list": [
+            "ice cream (48 oz)",
+            "broccoli crowns (1 lb)",
+            "frozen pepperoni pizza (12\")",
+            "friendly farms protein yogurt (vanilla 32 oz)",
+            "equate daily multivitamin (200 ct)",
+            "good & gather blue corn tortilla chips (16 oz)",
+            "old-fashioned oats (42 oz)",
+            "sriracha sauce (17 oz)",
+            "paper towels (6 rolls)",
+            "trail mix (24 oz)"
+        ],
+        "quantity_count": {
+            "ice cream (48 oz)": 1,
+            "broccoli crowns (1 lb)": 2,
+            "frozen pepperoni pizza (12\")": 2,
+            "friendly farms protein yogurt (vanilla 32 oz)": 4,
+            "equate daily multivitamin (200 ct)": 1,
+            "good & gather blue corn tortilla chips (16 oz)": 0,
+            "old-fashioned oats (42 oz)": 0,
+            "sriracha sauce (17 oz)": 0,
+            "paper towels (6 rolls)": 0,
+            "trail mix (24 oz)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "piggly wiggly buttermilk biscuits (12 ct)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 2.99
+            },
+            "trail mix (24 oz)": {
+                "1": 4.99,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 5.49
+            },
+            "simply nature organic muesli (17.6 oz)": {
+                "1": 3.79,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "piggly wiggly smoked sausage (14 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 3.49
+            },
+            "gala apples (3 lb bag)": {
+                "1": 3.49,
+                "2": 3.68,
+                "3": 4.29,
+                "4": 4.49,
+                "5": 3.99
+            },
+            "good & gather blue corn tortilla chips (16 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": 3.29,
+                "5": -1
+            },
+            "laundry detergent (100 oz)": {
+                "1": 8.49,
+                "2": 9.24,
+                "3": 11.49,
+                "4": 12.49,
+                "5": 10.49
+            },
+            "frozen pepperoni pizza (12\")": {
+                "1": 3.49,
+                "2": 3.98,
+                "3": -1,
+                "4": -1,
+                "5": 4.19
+            },
+            "ground coffee medium roast (12 oz)": {
+                "1": 3.99,
+                "2": 4.24,
+                "3": 5.49,
+                "4": 5.69,
+                "5": 5.29
+            },
+            "good & gather sparkling cold brew (11 oz can)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": 2.49,
+                "5": -1
+            }
+        },
+        "shopping_list": [
+            "piggly wiggly buttermilk biscuits (12 ct)",
+            "trail mix (24 oz)",
+            "simply nature organic muesli (17.6 oz)",
+            "piggly wiggly smoked sausage (14 oz)",
+            "gala apples (3 lb bag)",
+            "good & gather blue corn tortilla chips (16 oz)",
+            "laundry detergent (100 oz)",
+            "frozen pepperoni pizza (12\")",
+            "ground coffee medium roast (12 oz)",
+            "good & gather sparkling cold brew (11 oz can)"
+        ],
+        "quantity_count": {
+            "piggly wiggly buttermilk biscuits (12 ct)": 1,
+            "trail mix (24 oz)": 4,
+            "simply nature organic muesli (17.6 oz)": 5,
+            "piggly wiggly smoked sausage (14 oz)": 5,
+            "gala apples (3 lb bag)": 2,
+            "good & gather blue corn tortilla chips (16 oz)": 1,
+            "laundry detergent (100 oz)": 1,
+            "frozen pepperoni pizza (12\")": 0,
+            "ground coffee medium roast (12 oz)": 0,
+            "good & gather sparkling cold brew (11 oz can)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "equate daily multivitamin (200 ct)": {
+                "1": -1,
+                "2": 7.44,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "gala apples (3 lb bag)": {
+                "1": 3.49,
+                "2": 3.68,
+                "3": 4.29,
+                "4": 4.49,
+                "5": 3.99
+            },
+            "paper plates (100 ct)": {
+                "1": 2.99,
+                "2": -1,
+                "3": 4.99,
+                "4": 4.59,
+                "5": 3.99
+            },
+            "piggly wiggly smoked sausage (14 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 3.49
+            },
+            "rotisserie chicken (ready-to-eat)": {
+                "1": -1,
+                "2": 6.98,
+                "3": 8.99,
+                "4": -1,
+                "5": 6.49
+            },
+            "publix premium key lime pie (whole)": {
+                "1": -1,
+                "2": -1,
+                "3": 9.99,
+                "4": -1,
+                "5": -1
+            },
+            "whole milk 1 gallon": {
+                "1": 2.89,
+                "2": 3.09,
+                "3": 3.79,
+                "4": 3.99,
+                "5": 3.49
+            },
+            "publix chicken tender sub (whole)": {
+                "1": -1,
+                "2": -1,
+                "3": 8.49,
+                "4": -1,
+                "5": -1
+            },
+            "ground coffee medium roast (12 oz)": {
+                "1": 3.99,
+                "2": 4.24,
+                "3": 5.49,
+                "4": 5.69,
+                "5": 5.29
+            },
+            "peanut butter (16 oz)": {
+                "1": 1.49,
+                "2": 1.74,
+                "3": 2.29,
+                "4": 2.39,
+                "5": 1.99
+            }
+        },
+        "shopping_list": [
+            "equate daily multivitamin (200 ct)",
+            "gala apples (3 lb bag)",
+            "paper plates (100 ct)",
+            "piggly wiggly smoked sausage (14 oz)",
+            "rotisserie chicken (ready-to-eat)",
+            "publix premium key lime pie (whole)",
+            "whole milk 1 gallon",
+            "publix chicken tender sub (whole)",
+            "ground coffee medium roast (12 oz)",
+            "peanut butter (16 oz)"
+        ],
+        "quantity_count": {
+            "equate daily multivitamin (200 ct)": 1,
+            "gala apples (3 lb bag)": 2,
+            "paper plates (100 ct)": 1,
+            "piggly wiggly smoked sausage (14 oz)": 1,
+            "rotisserie chicken (ready-to-eat)": 4,
+            "publix premium key lime pie (whole)": 1,
+            "whole milk 1 gallon": 0,
+            "publix chicken tender sub (whole)": 0,
+            "ground coffee medium roast (12 oz)": 0,
+            "peanut butter (16 oz)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "equate daily multivitamin (200 ct)": {
+                "1": -1,
+                "2": 7.44,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "simply nature organic muesli (17.6 oz)": {
+                "1": 3.79,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "energy drink 4-pack": {
+                "1": -1,
+                "2": 4.48,
+                "3": -1,
+                "4": 5.29,
+                "5": 4.19
+            },
+            "piggly wiggly pimento cheese (12 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 3.99
+            },
+            "dish soap (19 oz)": {
+                "1": 1.09,
+                "2": 1.18,
+                "3": 1.69,
+                "4": 1.49,
+                "5": 1.39
+            },
+            "favorite day sea salt caramels (12 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": 3.99,
+                "5": -1
+            },
+            "coca-cola 12-pack (12oz cans)": {
+                "1": 6.99,
+                "2": 7.49,
+                "3": 8.49,
+                "4": 8.99,
+                "5": 8.29
+            },
+            "specially selected brioche buns (8 ct)": {
+                "1": 3.49,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "laundry detergent (100 oz)": {
+                "1": 8.49,
+                "2": 9.24,
+                "3": 11.49,
+                "4": 12.49,
+                "5": 10.49
+            },
+            "shredded cheddar cheese (8 oz)": {
+                "1": 2.19,
+                "2": 2.38,
+                "3": 3.19,
+                "4": 3.09,
+                "5": 2.89
+            }
+        },
+        "shopping_list": [
+            "equate daily multivitamin (200 ct)",
+            "simply nature organic muesli (17.6 oz)",
+            "energy drink 4-pack",
+            "piggly wiggly pimento cheese (12 oz)",
+            "dish soap (19 oz)",
+            "favorite day sea salt caramels (12 oz)",
+            "coca-cola 12-pack (12oz cans)",
+            "specially selected brioche buns (8 ct)",
+            "laundry detergent (100 oz)",
+            "shredded cheddar cheese (8 oz)"
+        ],
+        "quantity_count": {
+            "equate daily multivitamin (200 ct)": 5,
+            "simply nature organic muesli (17.6 oz)": 1,
+            "energy drink 4-pack": 3,
+            "piggly wiggly pimento cheese (12 oz)": 0,
+            "dish soap (19 oz)": 0,
+            "favorite day sea salt caramels (12 oz)": 0,
+            "coca-cola 12-pack (12oz cans)": 0,
+            "specially selected brioche buns (8 ct)": 0,
+            "laundry detergent (100 oz)": 0,
+            "shredded cheddar cheese (8 oz)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "long grain rice (2 lb)": {
+                "1": 1.79,
+                "2": 1.98,
+                "3": 2.39,
+                "4": 2.59,
+                "5": 2.19
+            },
+            "salsa medium (16 oz)": {
+                "1": 1.39,
+                "2": -1,
+                "3": 2.19,
+                "4": -1,
+                "5": -1
+            },
+            "onn. usb-c cable 10ft": {
+                "1": -1,
+                "2": 8.88,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "publix premium pasta sauce roasted garlic (24 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": 3.29,
+                "4": -1,
+                "5": -1
+            },
+            "shredded cheddar cheese (8 oz)": {
+                "1": 2.19,
+                "2": 2.38,
+                "3": 3.19,
+                "4": 3.09,
+                "5": 2.89
+            },
+            "publix premium key lime pie (whole)": {
+                "1": -1,
+                "2": -1,
+                "3": 9.99,
+                "4": -1,
+                "5": -1
+            },
+            "paper plates (100 ct)": {
+                "1": 2.99,
+                "2": -1,
+                "3": 4.99,
+                "4": 4.59,
+                "5": 3.99
+            },
+            "piggly wiggly smoked sausage (14 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 3.49
+            },
+            "russet potatoes (5 lb)": {
+                "1": 2.49,
+                "2": 2.68,
+                "3": 3.19,
+                "4": 3.29,
+                "5": 2.99
+            },
+            "romaine hearts (3 ct)": {
+                "1": 2.49,
+                "2": 2.78,
+                "3": 3.29,
+                "4": 3.39,
+                "5": 2.99
+            }
+        },
+        "shopping_list": [
+            "long grain rice (2 lb)",
+            "salsa medium (16 oz)",
+            "onn. usb-c cable 10ft",
+            "publix premium pasta sauce roasted garlic (24 oz)",
+            "shredded cheddar cheese (8 oz)",
+            "publix premium key lime pie (whole)",
+            "paper plates (100 ct)",
+            "piggly wiggly smoked sausage (14 oz)",
+            "russet potatoes (5 lb)",
+            "romaine hearts (3 ct)"
+        ],
+        "quantity_count": {
+            "long grain rice (2 lb)": 0,
+            "salsa medium (16 oz)": 0,
+            "onn. usb-c cable 10ft": 0,
+            "publix premium pasta sauce roasted garlic (24 oz)": 0,
+            "shredded cheddar cheese (8 oz)": 0,
+            "publix premium key lime pie (whole)": 0,
+            "paper plates (100 ct)": 0,
+            "piggly wiggly smoked sausage (14 oz)": 0,
+            "russet potatoes (5 lb)": 0,
+            "romaine hearts (3 ct)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "organic spring mix (5 oz)": {
+                "1": 2.49,
+                "2": -1,
+                "3": 3.49,
+                "4": 3.19,
+                "5": -1
+            },
+            "hummus (10 oz)": {
+                "1": 1.99,
+                "2": -1,
+                "3": 3.49,
+                "4": 3.19,
+                "5": -1
+            },
+            "tomatoes (1 lb)": {
+                "1": 1.39,
+                "2": 1.58,
+                "3": 1.99,
+                "4": 2.09,
+                "5": 1.69
+            },
+            "boneless skinless chicken breast (1 lb)": {
+                "1": 2.99,
+                "2": 3.19,
+                "3": 3.99,
+                "4": 4.29,
+                "5": 3.59
+            },
+            "laundry detergent (100 oz)": {
+                "1": 8.49,
+                "2": 9.24,
+                "3": 11.49,
+                "4": 12.49,
+                "5": 10.49
+            },
+            "sweet corn (15 oz can)": {
+                "1": 0.89,
+                "2": 0.94,
+                "3": 1.09,
+                "4": 1.19,
+                "5": 0.99
+            },
+            "broccoli crowns (1 lb)": {
+                "1": 1.79,
+                "2": 1.98,
+                "3": 2.19,
+                "4": 2.29,
+                "5": 2.09
+            },
+            "russet potatoes (5 lb)": {
+                "1": 2.49,
+                "2": 2.68,
+                "3": 3.19,
+                "4": 3.29,
+                "5": 2.99
+            },
+            "bottled water (24-pack 16.9oz)": {
+                "1": 2.59,
+                "2": 3.18,
+                "3": 3.99,
+                "4": 3.79,
+                "5": 3.59
+            },
+            "simply nature organic muesli (17.6 oz)": {
+                "1": 3.79,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            }
+        },
+        "shopping_list": [
+            "organic spring mix (5 oz)",
+            "hummus (10 oz)",
+            "tomatoes (1 lb)",
+            "boneless skinless chicken breast (1 lb)",
+            "laundry detergent (100 oz)",
+            "sweet corn (15 oz can)",
+            "broccoli crowns (1 lb)",
+            "russet potatoes (5 lb)",
+            "bottled water (24-pack 16.9oz)",
+            "simply nature organic muesli (17.6 oz)"
+        ],
+        "quantity_count": {
+            "organic spring mix (5 oz)": 1,
+            "hummus (10 oz)": 3,
+            "tomatoes (1 lb)": 2,
+            "boneless skinless chicken breast (1 lb)": 1,
+            "laundry detergent (100 oz)": 1,
+            "sweet corn (15 oz can)": 3,
+            "broccoli crowns (1 lb)": 0,
+            "russet potatoes (5 lb)": 0,
+            "bottled water (24-pack 16.9oz)": 0,
+            "simply nature organic muesli (17.6 oz)": 0
+        }
+    },
+    {
+        "store_coords": {
+            "0": [
+                0,
+                0
+            ],
+            "1": [
+                1.39,
+                -1.19
+            ],
+            "2": [
+                -1.38,
+                1.54
+            ],
+            "3": [
+                -0.22,
+                -0.35
+            ],
+            "4": [
+                1.8,
+                -1.67
+            ],
+            "5": [
+                -0.72,
+                -1.41
+            ]
+        },
+        "item_prices": {
+            "bottled water (24-pack 16.9oz)": {
+                "1": 2.59,
+                "2": 3.18,
+                "3": 3.99,
+                "4": 3.79,
+                "5": 3.59
+            },
+            "hummus (10 oz)": {
+                "1": 1.99,
+                "2": -1,
+                "3": 3.49,
+                "4": 3.19,
+                "5": -1
+            },
+            "romaine hearts (3 ct)": {
+                "1": 2.49,
+                "2": 2.78,
+                "3": 3.29,
+                "4": 3.39,
+                "5": 2.99
+            },
+            "great value mesquite bbq chips (party size)": {
+                "1": -1,
+                "2": 3.68,
+                "3": -1,
+                "4": -1,
+                "5": -1
+            },
+            "piggly wiggly smoked sausage (14 oz)": {
+                "1": -1,
+                "2": -1,
+                "3": -1,
+                "4": -1,
+                "5": 3.49
+            },
+            "salsa medium (16 oz)": {
+                "1": 1.39,
+                "2": -1,
+                "3": 2.19,
+                "4": -1,
+                "5": -1
+            },
+            "paper towels (6 rolls)": {
+                "1": 5.49,
+                "2": 6.24,
+                "3": 7.79,
+                "4": 8.19,
+                "5": 6.99
+            },
+            "black beans (15 oz can)": {
+                "1": 0.89,
+                "2": 0.94,
+                "3": 1.09,
+                "4": 1.19,
+                "5": 0.99
+            },
+            "grape jelly (20 oz)": {
+                "1": 1.39,
+                "2": 1.62,
+                "3": 2.19,
+                "4": 2.29,
+                "5": 1.79
+            },
+            "baby wipes (3 x 80 ct)": {
+                "1": 4.49,
+                "2": 5.48,
+                "3": 6.49,
+                "4": 6.19,
+                "5": -1
+            }
+        },
+        "shopping_list": [
+            "bottled water (24-pack 16.9oz)",
+            "hummus (10 oz)",
+            "romaine hearts (3 ct)",
+            "great value mesquite bbq chips (party size)",
+            "piggly wiggly smoked sausage (14 oz)",
+            "salsa medium (16 oz)",
+            "paper towels (6 rolls)",
+            "black beans (15 oz can)",
+            "grape jelly (20 oz)",
+            "baby wipes (3 x 80 ct)"
+        ],
+        "quantity_count": {
+            "bottled water (24-pack 16.9oz)": 2,
+            "hummus (10 oz)": 5,
+            "romaine hearts (3 ct)": 1,
+            "great value mesquite bbq chips (party size)": 1,
+            "piggly wiggly smoked sausage (14 oz)": 3,
+            "salsa medium (16 oz)": 4,
+            "paper towels (6 rolls)": 0,
+            "black beans (15 oz can)": 0,
+            "grape jelly (20 oz)": 0,
+            "baby wipes (3 x 80 ct)": 0
+        }
     }
-  },
-  {
-    "store_coords": {
-      "0": [
-        7.7,
-        0.6
-      ],
-      "1": [
-        5.6,
-        2.9
-      ],
-      "2": [
-        9.0,
-        0.4
-      ],
-      "3": [
-        10000.0,
-        10000.0
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "apple",
-      "yogurt",
-      "bread"
-    ],
-    "item_prices": {
-      "apple": {
-        "1": 4.93,
-        "2": 1.48,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "yogurt": {
-        "1": 4.54,
-        "2": 1.97,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "bread": {
-        "1": 2.3,
-        "2": 4.02,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_6": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "apple": 1,
-      "yogurt": 2,
-      "bread": 4,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1,
-      "dummy_item_6": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        2.5,
-        5.4
-      ],
-      "1": [
-        3.3,
-        2.3
-      ],
-      "2": [
-        0.2,
-        8.2
-      ],
-      "3": [
-        8.2,
-        9.5
-      ],
-      "4": [
-        8.3,
-        8.9
-      ],
-      "5": [
-        4.6,
-        9.5
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "bread",
-      "apple"
-    ],
-    "item_prices": {
-      "bread": {
-        "1": 1.58,
-        "2": 2.31,
-        "3": 9.87,
-        "4": 3.01,
-        "5": 6.28,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "apple": {
-        "1": 4.85,
-        "2": 3.37,
-        "3": 8.04,
-        "4": 2.79,
-        "5": 1.64,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_6": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_7": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "bread": 2,
-      "apple": 5,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1,
-      "dummy_item_6": 1,
-      "dummy_item_7": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        8.9,
-        6.8
-      ],
-      "1": [
-        7.5,
-        0.9
-      ],
-      "2": [
-        0.3,
-        8.5
-      ],
-      "3": [
-        0.3,
-        1.4
-      ],
-      "4": [
-        5.3,
-        9.8
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "bread",
-      "cereal",
-      "milk"
-    ],
-    "item_prices": {
-      "bread": {
-        "1": 6.95,
-        "2": 6.19,
-        "3": 2.27,
-        "4": 1.14,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cereal": {
-        "1": 1.72,
-        "2": 6.84,
-        "3": 1.58,
-        "4": 10.68,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "milk": {
-        "1": 3.81,
-        "2": 8.76,
-        "3": 8.51,
-        "4": 1.62,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_6": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "bread": 3,
-      "cereal": 5,
-      "milk": 17,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1,
-      "dummy_item_6": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        8.1,
-        6.0
-      ],
-      "1": [
-        0.1,
-        5.3
-      ],
-      "2": [
-        7.2,
-        7.5
-      ],
-      "3": [
-        1.7,
-        5.3
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "cheese",
-      "eggs",
-      "milk",
-      "butter"
-    ],
-    "item_prices": {
-      "cheese": {
-        "1": 11.74,
-        "2": 9.3,
-        "3": 3.41,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "eggs": {
-        "1": 1.39,
-        "2": 4.76,
-        "3": 2.94,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "milk": {
-        "1": 4.06,
-        "2": 1.35,
-        "3": 1.4,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "butter": {
-        "1": 3.24,
-        "2": 4.3,
-        "3": 2.48,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "cheese": 3,
-      "eggs": 11,
-      "milk": 4,
-      "butter": 2,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        3.7,
-        8.2
-      ],
-      "1": [
-        5.4,
-        9.0
-      ],
-      "2": [
-        4.1,
-        9.2
-      ],
-      "3": [
-        7.1,
-        3.0
-      ],
-      "4": [
-        9.4,
-        4.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "eggs",
-      "banana",
-      "cereal",
-      "cheese"
-    ],
-    "item_prices": {
-      "eggs": {
-        "1": 2.0,
-        "2": 3.54,
-        "3": 3.66,
-        "4": 1.95,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "banana": {
-        "1": 9.75,
-        "2": 14.27,
-        "3": 4.21,
-        "4": 2.1,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cereal": {
-        "1": 3.41,
-        "2": 3.92,
-        "3": 3.25,
-        "4": 1.97,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cheese": {
-        "1": 5.78,
-        "2": 2.74,
-        "3": 4.57,
-        "4": 4.32,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "eggs": 7,
-      "banana": 3,
-      "cereal": 4,
-      "cheese": 4,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        1.6,
-        3.9
-      ],
-      "1": [
-        3.6,
-        2.8
-      ],
-      "2": [
-        9.7,
-        9.7
-      ],
-      "3": [
-        9.3,
-        3.2
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "juice",
-      "apple",
-      "milk",
-      "cheese"
-    ],
-    "item_prices": {
-      "juice": {
-        "1": 3.97,
-        "2": 1.28,
-        "3": 1.17,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "apple": {
-        "1": 1.4,
-        "2": 3.99,
-        "3": 7.82,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "milk": {
-        "1": 3.25,
-        "2": 8.21,
-        "3": 4.8,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cheese": {
-        "1": 11.85,
-        "2": 2.6,
-        "3": 2.75,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "juice": 1,
-      "apple": 2,
-      "milk": 9,
-      "cheese": 2,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        4.3,
-        1.1
-      ],
-      "1": [
-        0.7,
-        1.5
-      ],
-      "2": [
-        0.5,
-        3.5
-      ],
-      "3": [
-        5.8,
-        8.0
-      ],
-      "4": [
-        2.9,
-        1.6
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "cereal",
-      "cheese",
-      "juice",
-      "banana"
-    ],
-    "item_prices": {
-      "cereal": {
-        "1": 5.37,
-        "2": 4.04,
-        "3": 11.94,
-        "4": 3.53,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cheese": {
-        "1": 3.9,
-        "2": 2.84,
-        "3": 3.44,
-        "4": 1.87,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "juice": {
-        "1": 3.65,
-        "2": 1.46,
-        "3": 2.77,
-        "4": 4.05,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "banana": {
-        "1": 4.21,
-        "2": 8.59,
-        "3": 13.86,
-        "4": 2.75,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "cereal": 4,
-      "cheese": 5,
-      "juice": 5,
-      "banana": 2,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        4.9,
-        5.6
-      ],
-      "1": [
-        8.8,
-        5.7
-      ],
-      "2": [
-        4.5,
-        8.9
-      ],
-      "3": [
-        3.5,
-        1.0
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "butter",
-      "juice",
-      "cheese"
-    ],
-    "item_prices": {
-      "butter": {
-        "1": 4.63,
-        "2": 3.7,
-        "3": 3.97,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "juice": {
-        "1": 1.01,
-        "2": 3.74,
-        "3": 1.29,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "cheese": {
-        "1": 4.59,
-        "2": 3.96,
-        "3": 3.34,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_6": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "butter": 4,
-      "juice": 4,
-      "cheese": 1,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1,
-      "dummy_item_6": 1
-    }
-  },
-  {
-    "store_coords": {
-      "0": [
-        1.9,
-        8.1
-      ],
-      "1": [
-        3.5,
-        0.9
-      ],
-      "2": [
-        2.6,
-        7.0
-      ],
-      "3": [
-        10000.0,
-        10000.0
-      ],
-      "4": [
-        10000.0,
-        10000.0
-      ],
-      "5": [
-        10000.0,
-        10000.0
-      ],
-      "6": [
-        10000.0,
-        10000.0
-      ],
-      "7": [
-        10000.0,
-        10000.0
-      ],
-      "8": [
-        10000.0,
-        10000.0
-      ],
-      "9": [
-        10000.0,
-        10000.0
-      ]
-    },
-    "shopping_list": [
-      "yogurt",
-      "eggs",
-      "butter",
-      "banana"
-    ],
-    "item_prices": {
-      "yogurt": {
-        "1": 1.15,
-        "2": 2.67,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "eggs": {
-        "1": 14.67,
-        "2": 2.25,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "butter": {
-        "1": 7.78,
-        "2": 2.61,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "banana": {
-        "1": 3.9,
-        "2": 4.02,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_0": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_1": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_2": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_3": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_4": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      },
-      "dummy_item_5": {
-        "0": 1000.0,
-        "1": 1000.0,
-        "2": 1000.0,
-        "3": 1000.0,
-        "4": 1000.0,
-        "5": 1000.0,
-        "6": 1000.0,
-        "7": 1000.0,
-        "8": 1000.0,
-        "9": 1000.0
-      }
-    },
-    "quantity_count": {
-      "yogurt": 2,
-      "eggs": 7,
-      "butter": 5,
-      "banana": 5,
-      "dummy_item_0": 1,
-      "dummy_item_1": 1,
-      "dummy_item_2": 1,
-      "dummy_item_3": 1,
-      "dummy_item_4": 1,
-      "dummy_item_5": 1
-    }
-  }
 ]
